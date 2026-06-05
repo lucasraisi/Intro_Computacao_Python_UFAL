@@ -1,3 +1,5 @@
+Atividade da Disciplina de Introdução à Computação do Curso de Engenharia de Energia da Universidade Federal de Alagoas
+
 # ============================================================
 # Universidade Federal de Alagoas
 # Introdução à Computação - Engenharia de Energia
